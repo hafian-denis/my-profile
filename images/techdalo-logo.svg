@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="48" viewBox="0 0 64 48" class="footer-icon">
+  <polygon points="32,6 62,21 52,26 32,16 12,26 2,21" fill="currentColor" />
+  <polygon points="12,29 32,39 52,29 62,34 32,48 2,34" fill="currentColor" />
+  <rect x="29" y="14" width="6" height="20" fill="currentColor" />
+</svg>
